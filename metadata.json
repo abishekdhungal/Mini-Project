@@ -1,0 +1,6 @@
+{
+  "name": "Smart Healthcare Assistant",
+  "description": "An AI-powered wellness portal featuring real-time vitals, AI symptom checker, interactive body map, HIPAA-compliant support chatbot, medicine manager, and emergency SOS.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
